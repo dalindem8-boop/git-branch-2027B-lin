@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sweet Cakes - Homemade Delights</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">🎂 Sweet Cakes</div>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link active">Home</a></li>
+                <li><a href="about.html" class="nav-link">About</a></li>
+                <li><a href="#signin" class="nav-link" onclick="openSignIn()">Sign In</a></li>
+                <li><a href="#signup" class="nav-link signup-btn" onclick="openSignUp()">Sign Up</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero">
+        <div class="hero-content">
+            <h1>Welcome to Sweet Cakes</h1>
+            <p>Freshly Baked, Homemade Cakes Made with Love</p>
+            <button class="cta-button">Order Now</button>
+        </div>
+    </header>
+
+    <!-- Featured Cakes Section -->
+    <section class="featured">
+        <h2>Our Specialty Cakes</h2>
+        <div class="cake-grid">
+            <div class="cake-card">
+                <div class="cake-image">🍰</div>
+                <h3>Chocolate Delight</h3>
+                <p>Rich, moist chocolate cake with creamy frosting</p>
+                <span class="price">$25</span>
+            </div>
+            <div class="cake-card">
+                <div class="cake-image">🎂</div>
+                <h3>Vanilla Dream</h3>
+                <p>Classic vanilla cake with fresh fruit toppings</p>
+                <span class="price">$22</span>
+            </div>
+            <div class="cake-card">
+                <div class="cake-image">🧁</div>
+                <h3>Strawberry Bliss</h3>
+                <p>Delicate strawberry cake with whipped cream</p>
+                <span class="price">$28</span>
+            </div>
+            <div class="cake-card">
+                <div class="cake-image">🍓</div>
+                <h3>Red Velvet Magic</h3>
+                <p>Elegant red velvet with cream cheese frosting</p>
+                <span class="price">$30</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- All Cakes Section -->
+    <section class="all-cakes">
+        <h2>All Our Delicious Cakes</h2>
+        <div class="cake-grid">
+            <div class="cake-card">
+                <div class="cake-image">🍰</div>
+                <h3>Chocolate Delight</h3>
+                <p>Rich, moist chocolate cake with creamy frosting</p>
+                <span class="price">$25</span>
+                <button class="add-to-cart">Add to Cart</button>
+            </div>
+            <div class="cake-card">
+                <div class="cake-image">🎂</div>
+                <h3>Vanilla Dream</h3>
+                <p>Classic vanilla cake with fresh fruit toppings</p>
+                <span class="price">$22</span>
+                <button class="add-to-cart">Add to Cart</button>
+            </div>
+            <div class="cake-card">
+                <div class="cake-image">🧁</div>
+                <h3>Strawberry Bliss</h3>
+                <p>Delicate strawberry cake with whipped cream</p>
+                <span class="price">$28</span>
+                <button class="add-to-cart">Add to Cart</button>
+            </div>
+            <div class="cake-card">
+                <div class="cake-image">🍓</div>
+                <h3>Red Velvet Magic</h3>
+                <p>Elegant red velvet with cream cheese frosting</p>
+                <span class="price">$30</span>
+                <button class="add-to-cart">Add to Cart</button>
+            </div>
+            <div class="cake-card">
+                <div class="cake-image">🍫</div>
+                <h3>Brownie Bliss</h3>
+                <p>Fudgy brownie cake with chocolate ganache</p>
+                <span class="price">$26</span>
+                <button class="add-to-cart">Add to Cart</button>
+            </div>
+            <div class="cake-card">
+                <div class="cake-image">🥕</div>
+                <h3>Carrot Cake</h3>
+                <p>Moist carrot cake with cream cheese frosting</p>
+                <span class="price">$24</span>
+                <button class="add-to-cart">Add to Cart</button>
+            </div>
+            <div class="cake-card">
+                <div class="cake-image">🍰</div>
+                <h3>Cheesecake Dream</h3>
+                <p>Creamy New York style cheesecake</p>
+                <span class="price">$32</span>
+                <button class="add-to-cart">Add to Cart</button>
+            </div>
+            <div class="cake-card">
+                <div class="cake-image">🥛</div>
+                <h3>Tiramisu Cake</h3>
+                <p>Classic Italian tiramisu with coffee flavor</p>
+                <span class="price">$28</span>
+                <button class="add-to-cart">Add to Cart</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reviews Section -->
+    <section class="reviews">
+        <h2>Customer Reviews</h2>
+        <div class="reviews-grid">
+            <div class="review-card">
+                <div class="stars">⭐⭐⭐⭐⭐</div>
+                <p>"The best cake I've ever had! The chocolate cake was moist and delicious. Highly recommend!"</p>
+                <strong>- Jennifer M.</strong>
+                <span class="date">2 weeks ago</span>
+            </div>
+            <div class="review-card">
+                <div class="stars">⭐⭐⭐⭐⭐</div>
+                <p>"Fresh, delicious, and beautifully presented. My daughter's birthday cake was perfect!"</p>
+                <strong>- Michael P.</strong>
+                <span class="date">3 weeks ago</span>
+            </div>
+            <div class="review-card">
+                <div class="stars">⭐⭐⭐⭐⭐</div>
+                <p>"Made my wedding day extra special. The custom cake design was amazing. Thank you!"</p>
+                <strong>- Emma & David</strong>
+                <span class="date">1 month ago</span>
+            </div>
+            <div class="review-card">
+                <div class="stars">⭐⭐⭐⭐⭐</div>
+                <p>"Excellent quality and taste. The delivery was on time and the cake was perfectly packaged."</p>
+                <strong>- Sarah K.</strong>
+                <span class="date">1 month ago</span>
+            </div>
+            <div class="review-card">
+                <div class="stars">⭐⭐⭐⭐⭐</div>
+                <p>"I've ordered from Sweet Cakes multiple times. Never disappoints! Love their strawberry cake!"</p>
+                <strong>- Robert J.</strong>
+                <span class="date">6 weeks ago</span>
+            </div>
+            <div class="review-card">
+                <div class="stars">⭐⭐⭐⭐⭐</div>
+                <p>"Customer service was excellent. They helped me customize my cake exactly as I wanted it."</p>
+                <strong>- Lisa Chen</strong>
+                <span class="date">2 months ago</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us -->
+    <section class="why-us">
+        <h2>Why Choose Us?</h2>
+        <div class="features">
+            <div class="feature">
+                <h3>🥄 Fresh Ingredients</h3>
+                <p>We use only the finest, freshest ingredients</p>
+            </div>
+            <div class="feature">
+                <h3>🎨 Custom Designs</h3>
+                <p>Personalized cakes for any occasion</p>
+            </div>
+            <div class="feature">
+                <h3>⚡ Quick Delivery</h3>
+                <p>Fast delivery within 24-48 hours</p>
+            </div>
+            <div class="feature">
+                <h3>💯 Quality Guaranteed</h3>
+                <p>100% satisfaction or your money back</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact">
+        <h2>Get In Touch</h2>
+        <div class="contact-container">
+            <div class="contact-info">
+                <h3>Contact Information</h3>
+                <div class="info-item">
+                    <h4>📍 Address</h4>
+                    <p>123 Baker Street<br>Sweet City, SC 12345<br>United States</p>
+                </div>
+                <div class="info-item">
+                    <h4>📞 Phone</h4>
+                    <p>(555) 123-4567<br>(555) 987-6543</p>
+                </div>
+                <div class="info-item">
+                    <h4>✉️ Email</h4>
+                    <p>info@sweetcakes.com<br>orders@sweetcakes.com</p>
+                </div>
+                <div class="info-item">
+                    <h4>⏰ Business Hours</h4>
+                    <p>Monday - Friday: 9:00 AM - 6:00 PM<br>
+                       Saturday: 10:00 AM - 5:00 PM<br>
+                       Sunday: Closed</p>
+                </div>
+            </div>
+            <div class="contact-form">
+                <h3>Send us a Message</h3>
+                <form>
+                    <div class="form-group">
+                        <label for="name">Name:</label>
+                        <input type="text" id="name" placeholder="Your name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email:</label>
+                        <input type="email" id="email" placeholder="Your email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="subject">Subject:</label>
+                        <input type="text" id="subject" placeholder="Message subject" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Message:</label>
+                        <textarea id="message" placeholder="Your message" rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="submit-btn">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sign In Modal -->
+    <div id="signinModal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeSignIn()">&times;</span>
+            <h2>Sign In</h2>
+            <form class="auth-form">
+                <div class="form-group">
+                    <label for="signin-email">Email:</label>
+                    <input type="email" id="signin-email" placeholder="Enter your email" required>
+                </div>
+                <div class="form-group">
+                    <label for="signin-password">Password:</label>
+                    <input type="password" id="signin-password" placeholder="Enter your password" required>
+                </div>
+                <div class="form-group checkbox">
+                    <input type="checkbox" id="remember-me">
+                    <label for="remember-me">Remember me</label>
+                </div>
+                <button type="submit" class="submit-btn">Sign In</button>
+                <p class="toggle-auth">Don't have an account? <a href="#" onclick="toggleAuth()">Sign Up</a></p>
+            </form>
+        </div>
+    </div>
+
+    <!-- Sign Up Modal -->
+    <div id="signupModal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeSignUp()">&times;</span>
+            <h2>Sign Up</h2>
+            <form class="auth-form">
+                <div class="form-group">
+                    <label for="signup-name">Full Name:</label>
+                    <input type="text" id="signup-name" placeholder="Enter your full name" required>
+                </div>
+                <div class="form-group">
+                    <label for="signup-email">Email:</label>
+                    <input type="email" id="signup-email" placeholder="Enter your email" required>
+                </div>
+                <div class="form-group">
+                    <label for="signup-phone">Phone:</label>
+                    <input type="tel" id="signup-phone" placeholder="Enter your phone number" required>
+                </div>
+                <div class="form-group">
+                    <label for="signup-password">Password:</label>
+                    <input type="password" id="signup-password" placeholder="Create a password" required>
+                </div>
+                <div class="form-group">
+                    <label for="signup-confirm">Confirm Password:</label>
+                    <input type="password" id="signup-confirm" placeholder="Confirm your password" required>
+                </div>
+                <div class="form-group checkbox">
+                    <input type="checkbox" id="terms" required>
+                    <label for="terms">I agree to the Terms & Conditions</label>
+                </div>
+                <button type="submit" class="submit-btn">Sign Up</button>
+                <p class="toggle-auth">Already have an account? <a href="#" onclick="toggleAuth()">Sign In</a></p>
+            </form>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>&copy; 2026 Sweet Cakes. All rights reserved.</p>
+        <p>Contact us: info@sweetcakes.com | Phone: (555) 123-4567</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
